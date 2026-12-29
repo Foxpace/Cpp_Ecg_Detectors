@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>ECG R-wave detectors for C++</title>
+  <defs>
+    <linearGradient id="tile" x2="1" y2="1">
+      <stop stop-color="#087D83"/>
+      <stop offset="1" stop-color="#112D51"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="122" height="122" rx="30" fill="url(#tile)"/>
+  <g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M25 42V30h18M85 30h18v12M25 86v12h18M85 98h18V86" opacity=".6"/>
+    <path d="M18 67h20l8-10 10 25 10-42 10 32 8-10 6 5h20"/>
+    <circle cx="66" cy="40" r="7" stroke="none" fill="#FFDA85"/>
+  </g>
+</svg>
